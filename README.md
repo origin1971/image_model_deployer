@@ -28,6 +28,16 @@ WAI-illustrious-SDXL v17.0 による画像生成API（RunPod Serverless）
 | `no_quality_tags` | bool | false | 品質タグ自動付与を無効化 |
 | `loras` | array | - | LoRA配列 `[{"url": "https://...", "strength": 0.8}]` |
 
+## 非公開 GitHub リポジトリの LoRA
+
+LoRA を非公開リポジトリのリリース添付ファイルとして置く場合は、エンドポイントの環境変数 `GITHUB_TOKEN` に、対象リポジトリの Contents: Read-only 権限を持つ Fine-grained token を設定する。
+
+```
+https://github.com/<owner>/<repo>/releases/download/<tag>/<file>.safetensors
+```
+
+このエンドポイントを呼び出せる人は、トークンで読めるリポジトリのリリースにある LoRA を利用できる。
+
 ## ビルド
 
 ```bash
