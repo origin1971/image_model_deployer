@@ -1,10 +1,10 @@
 # Image Model Deployer
 
-WAI-illustrious-SDXL v16.0 による画像生成API（RunPod Serverless）
+WAI-illustrious-SDXL v17.0 による画像生成API（RunPod Serverless）
 
 ## 概要
 
-テキストプロンプトから画像を生成するAPI。ComfyUIバックエンドでWAI-illustrious-SDXL v16.0（SDXLベース）モデルを使用し、RunPod Serverless上で動作する。
+テキストプロンプトから画像を生成するAPI。ComfyUIバックエンドでWAI-illustrious-SDXL v17.0（SDXLベース）モデルを使用し、RunPod Serverless上で動作する。
 
 ## 機能
 
@@ -38,7 +38,7 @@ docker build --build-arg CIVITAI_API_TOKEN=your-token -t image-model-deployer .
 
 | コンポーネント | 詳細 |
 |--------------|------|
-| 生成モデル | WAI-illustrious-SDXL v16.0 (SDXL, 6.9GB, Civitai (要トークン)) |
+| 生成モデル | WAI-illustrious-SDXL v17.0 (SDXL, 6.9GB, Civitai (要トークン)) |
 | CLIP Skip | 2 |
 | サンプラー | Euler Ancestral (Normal) |
 | バックエンド | ComfyUI |
@@ -64,7 +64,7 @@ docker build --build-arg CIVITAI_API_TOKEN=your-token -t image-model-deployer .
 | `RealisticFreedom` | Realistic Freedom Omega | Civitai (要トークン) |
 | `PerfectDeliberate` | PerfectDeliberate v9.0 | Civitai (要トークン) |
 | `UnholyDesireMix-SinisterAestheticV8` | Unholy Desire Mix v8 | Civitai (要トークン) |
-| `WAI-Illustrious-SDXL` | WAI-illustrious-SDXL v16.0 | Civitai (要トークン) |
+| `WAI-Illustrious-SDXL` | WAI-illustrious-SDXL v17.0 | Civitai (要トークン) |
 
 Civitaiモデルのビルドには `--build-arg CIVITAI_API_TOKEN=...` が必要です。
 

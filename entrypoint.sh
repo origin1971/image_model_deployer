@@ -2,7 +2,7 @@
 set -e
 
 # Verify checkpoint exists and is valid
-CKPT_PATH="/ComfyUI/models/checkpoints/WAI-Nsfw-Illustrious-16.safetensors"
+CKPT_PATH="/ComfyUI/models/checkpoints/WAI-Nsfw-Illustrious-17.safetensors"
 if [ ! -f "$CKPT_PATH" ]; then
     echo "ERROR: Checkpoint not found at $CKPT_PATH. Rebuild the image."
     exit 1

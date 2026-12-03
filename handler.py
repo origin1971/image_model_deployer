@@ -1,5 +1,5 @@
 """
-RunPod Serverless Handler for WAI-illustrious-SDXL v16.0 Image Generation
+RunPod Serverless Handler for WAI-illustrious-SDXL v17.0 Image Generation
 Text prompt -> Generated image (JPEG, Base64)
 """
 
